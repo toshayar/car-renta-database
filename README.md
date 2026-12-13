@@ -16,6 +16,5 @@ pg_dump -h localhost -U postgres --no-owner --no-privileges --clean --if-exists 
 - `db/schema.sql` — таблицы, ключи, проверки, связи и индексы  
 - `db/seed.sql` — демонстрационные данные  
 - `queries/` — десять запросов по уровням сложности  
-- `docs/er.mmd` — ER-диаграмма в Mermaid  
 - `docs/d.kostenko.pdf` — пояснительная записка  
 - `d.kostenko.sql` — полный SQL-дамп с данными  
